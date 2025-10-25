@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"><head><title>My Applications</title></head><body>
+<h1>My Applications</h1>
+<ul>
+<li th:each="a : ${applications}">
+<span th:text="${a.job.title}"></span> — <span th:text="${a.status}"></span>
+</li>
+</ul>
+</body></html>

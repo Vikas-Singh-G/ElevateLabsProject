@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"><head><title th:text="${job.title}">Job</title></head><body>
+<h1 th:text="${job.title}"></h1>
+<p th:text="${job.description}"></p>
+<p>Location: <span th:text="${job.location}"></span></p>
+<form th:action="@{'/jobs/' + ${job.id} + '/apply'}" method="post">
+<textarea name="coverLetter" placeholder="Cover letter"></textarea><br/>
+<button type="submit">Apply</button>
+</form>
+</body></html>

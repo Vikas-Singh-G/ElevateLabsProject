@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"><head><title>Jobs</title></head><body>
+<h1>Jobs</h1>
+<form action="/jobs" method="get">
+<input type="text" name="q" placeholder="search" th:value="${q}"><button type="submit">Search</button>
+</form>
+<ul>
+<li th:each="job : ${jobs}">
+<a th:href="@{'/jobs/' + ${job.id}}" th:text="${job.title}"></a> — <span th:text="${job.location}"></span>
+</li>
+</ul>
+</body></html>

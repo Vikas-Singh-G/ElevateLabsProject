@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"><head><title>My Jobs</title></head><body>
+<h1>My Jobs</h1>
+<ul>
+<li th:each="j : ${jobs}">
+<span th:text="${j.title}"></span> — <a th:href="@{'/employer/applications/' + ${j.id}}">View Applications</a>
+</li>
+</ul>
+<a th:href="@{/employer/jobs/new}">Create new job</a>
+</body></html>
